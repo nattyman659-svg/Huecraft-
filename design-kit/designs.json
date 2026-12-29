@@ -1,0 +1,1779 @@
+[
+ {
+  "name": "Ocean Night",
+  "layout": "split",
+  "font": "modern",
+  "animation": "slide-side",
+  "colors": [
+   "#001238",
+   "#FFFFFF",
+   "#7EF87F",
+   "#001238"
+  ]
+ },
+ {
+  "name": "Bold Club",
+  "layout": "poster",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#C91E00",
+   "#FFFFFF",
+   "#C5F70A",
+   "#111111"
+  ]
+ },
+ {
+  "name": "Sky Day",
+  "layout": "center",
+  "font": "poster",
+  "animation": "slide-up",
+  "colors": [
+   "#8FD0FF",
+   "#06223D",
+   "#B81B00",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Soft Rose",
+  "layout": "split",
+  "font": "elegant",
+  "animation": "fade",
+  "colors": [
+   "#FFF0F3",
+   "#3D0F1F",
+   "#A4133C",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Candy Pop",
+  "layout": "cards",
+  "font": "friendly",
+  "animation": "pop",
+  "colors": [
+   "#FFF4C2",
+   "#2B1B5A",
+   "#6A2FE0",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Forest",
+  "layout": "side",
+  "font": "elegant",
+  "animation": "slide-up",
+  "colors": [
+   "#10291F",
+   "#EAF4EC",
+   "#D9B44A",
+   "#10291F"
+  ]
+ },
+ {
+  "name": "Neon Tech",
+  "layout": "center",
+  "font": "tech",
+  "animation": "fade",
+  "colors": [
+   "#0D0B1F",
+   "#F1F0FF",
+   "#00E5FF",
+   "#06121A"
+  ]
+ },
+ {
+  "name": "Sunset",
+  "layout": "poster",
+  "font": "modern",
+  "animation": "float",
+  "colors": [
+   "#3B1450",
+   "#FFF3E6",
+   "#FF9F45",
+   "#2A0E38"
+  ]
+ },
+ {
+  "name": "Mint Studio",
+  "layout": "split",
+  "font": "friendly",
+  "animation": "float",
+  "colors": [
+   "#E6FFF5",
+   "#073B2C",
+   "#0B7A57",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Mono Ink",
+  "layout": "side",
+  "font": "tech",
+  "animation": "slide-side",
+  "colors": [
+   "#FFFFFF",
+   "#111111",
+   "#1F3BFF",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Coffee House",
+  "layout": "magazine",
+  "font": "elegant",
+  "animation": "fade",
+  "colors": [
+   "#2B1A12",
+   "#FBEFE0",
+   "#E8A862",
+   "#2B1A12"
+  ]
+ },
+ {
+  "name": "Aurora",
+  "layout": "glass",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#071A2B",
+   "#EFFFFA",
+   "#3DF5B0",
+   "#04241A"
+  ]
+ },
+ {
+  "name": "Lemon Press",
+  "layout": "magazine",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#FFF36B",
+   "#161616",
+   "#161616",
+   "#FFF36B"
+  ]
+ },
+ {
+  "name": "Lavender",
+  "layout": "glass",
+  "font": "friendly",
+  "animation": "fade",
+  "colors": [
+   "#F1ECFF",
+   "#241A4A",
+   "#5B3FD6",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Cherry",
+  "layout": "center",
+  "font": "elegant",
+  "animation": "pop",
+  "colors": [
+   "#5C0A1E",
+   "#FFEDEF",
+   "#FF9DAE",
+   "#3A0512"
+  ]
+ },
+ {
+  "name": "Clean Clinic",
+  "layout": "split",
+  "font": "tech",
+  "animation": "slide-up",
+  "colors": [
+   "#F4FAFF",
+   "#0B2A45",
+   "#0661A8",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Arcade",
+  "layout": "cards",
+  "font": "modern",
+  "animation": "pop",
+  "colors": [
+   "#140A2E",
+   "#FFFFFF",
+   "#FF4FD8",
+   "#1E0318"
+  ]
+ },
+ {
+  "name": "Earth",
+  "layout": "side",
+  "font": "friendly",
+  "animation": "slide-side",
+  "colors": [
+   "#F3EADB",
+   "#33291C",
+   "#7A4B1E",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Steel",
+  "layout": "cards",
+  "font": "tech",
+  "animation": "slide-up",
+  "colors": [
+   "#1D232B",
+   "#EEF2F6",
+   "#FFB020",
+   "#1D232B"
+  ]
+ },
+ {
+  "name": "Peach Party",
+  "layout": "poster",
+  "font": "friendly",
+  "animation": "float",
+  "colors": [
+   "#FFD9C2",
+   "#46140A",
+   "#A8321A",
+   "#FFFFFF"
+  ]
+ },
+ {
+  "name": "Juice Pop",
+  "layout": "tiles",
+  "font": "chunky",
+  "animation": "pop",
+  "colors": [
+   "#F9B8C8",
+   "#7A0A16",
+   "#FA6218",
+   "#1A0600"
+  ],
+  "swatches": [
+   [
+    "Mandarin",
+    "#FA6218"
+   ],
+   [
+    "Blush pink",
+    "#F9B8C8"
+   ],
+   [
+    "Daffodil",
+    "#E8E84F"
+   ]
+  ],
+  "title": "Fresh Sip",
+  "line": "Real fruit, no fuss",
+  "photo": "juice"
+ },
+ {
+  "name": "Pocket Pay",
+  "layout": "tiles",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#05087A",
+   "#FFFFFF",
+   "#DDF02C",
+   "#0A0C30"
+  ],
+  "swatches": [
+   [
+    "Ocean blue",
+    "#0A7AC4"
+   ],
+   [
+    "Midnight",
+    "#05087A"
+   ],
+   [
+    "Acid yellow",
+    "#DDF02C"
+   ]
+  ],
+  "title": "PayGo",
+  "line": "Money that moves with you",
+  "photo": "pay"
+ },
+ {
+  "name": "Night Studio",
+  "layout": "tiles",
+  "font": "tech",
+  "animation": "fade",
+  "colors": [
+   "#060507",
+   "#C8CCD0",
+   "#F54A05",
+   "#150500"
+  ],
+  "swatches": [
+   [
+    "Galaxy black",
+    "#060507"
+   ],
+   [
+    "Seal grey",
+    "#C8CCD0"
+   ],
+   [
+    "Sunrise",
+    "#F54A05"
+   ]
+  ],
+  "title": "Ember Lab",
+  "line": "Design that refuses to blend in",
+  "photo": "studio"
+ },
+ {
+  "name": "Calm Flow",
+  "layout": "blocks",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#FAFAFC",
+   "#2B2F45",
+   "#7A4FD6",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Periwinkle",
+    "#7A93F8"
+   ],
+   [
+    "Lilac",
+    "#BC74E8"
+   ],
+   [
+    "Peach",
+    "#F8A070"
+   ]
+  ],
+  "title": "Less noise. More progress.",
+  "line": "One simple board for your whole team.",
+  "photo": ""
+ },
+ {
+  "name": "Fizz Drop",
+  "layout": "bigword",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#0A12E0",
+   "#FFFFFF",
+   "#FF0A8E",
+   "#16000C"
+  ],
+  "swatches": [
+   [
+    "Electric blue",
+    "#0A12E0"
+   ],
+   [
+    "Hot pink",
+    "#FF0A8E"
+   ],
+   [
+    "Rose",
+    "#E0A4AA"
+   ]
+  ],
+  "title": "FIZZING",
+  "line": "Bright flavor for every day.",
+  "photo": "fizz"
+ },
+ {
+  "name": "Warm Spaces",
+  "layout": "showcase",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#1C1713",
+   "#F3E9DC",
+   "#E8C49C",
+   "#1C1713"
+  ],
+  "swatches": [
+   [
+    "Espresso",
+    "#1C1713"
+   ],
+   [
+    "Taupe",
+    "#BC9C80"
+   ],
+   [
+    "Sand",
+    "#E8C49C"
+   ]
+  ],
+  "title": "Your space, beautifully shown.",
+  "line": "Present every room with care.",
+  "photo": "room"
+ },
+ {
+  "name": "Postcard Coast",
+  "layout": "hero",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#06479E",
+   "#F4F0E4",
+   "#FA8F84",
+   "#2A0806"
+  ],
+  "swatches": [
+   [
+    "Postcard blue",
+    "#0670DE"
+   ],
+   [
+    "Porcelain",
+    "#F4F0E4"
+   ],
+   [
+    "Coral",
+    "#FA8F84"
+   ]
+  ],
+  "title": "SUN CITY. ONE LAST RIDE.",
+  "line": "A road story by the sea.",
+  "photo": "coast"
+ },
+ {
+  "name": "Marina Morning",
+  "layout": "hero",
+  "font": "friendly",
+  "animation": "fade",
+  "colors": [
+   "#2F5585",
+   "#FFFFFF",
+   "#E8A67C",
+   "#241005"
+  ],
+  "swatches": [
+   [
+    "Marina blue",
+    "#4470AC"
+   ],
+   [
+    "Tidal aqua",
+    "#94C4CC"
+   ],
+   [
+    "Peach",
+    "#E8A67C"
+   ]
+  ],
+  "title": "Welcome to the bay",
+  "line": "Slow mornings on calm water.",
+  "photo": "marina"
+ },
+ {
+  "name": "Sunset Drive",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#2C1238",
+   "#FFFFFF",
+   "#F4688A",
+   "#22040E"
+  ],
+  "swatches": [
+   [
+    "Cobalt",
+    "#05309C"
+   ],
+   [
+    "Plum",
+    "#2C1238"
+   ],
+   [
+    "Neon rose",
+    "#F4688A"
+   ]
+  ],
+  "title": "DRIVE INTO DUSK",
+  "line": "Palm roads and pink skies.",
+  "photo": "sunset"
+ },
+ {
+  "name": "Orange Splash",
+  "layout": "bigword",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#C24F00",
+   "#FFFFFF",
+   "#BFE3FA",
+   "#022A40"
+  ],
+  "swatches": [
+   [
+    "Tiger orange",
+    "#F98000"
+   ],
+   [
+    "Sky blue",
+    "#8BC3E3"
+   ],
+   [
+    "Space blue",
+    "#022A40"
+   ]
+  ],
+  "title": "SPLASH",
+  "line": "Sunshine in every can.",
+  "photo": "splash"
+ },
+ {
+  "name": "Legal Edge",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#100C10",
+   "#F5F3F8",
+   "#D182F8",
+   "#1A0526"
+  ],
+  "swatches": [
+   [
+    "Charcoal",
+    "#100C10"
+   ],
+   [
+    "Off white",
+    "#F5F3F8"
+   ],
+   [
+    "Lilac",
+    "#D182F8"
+   ]
+  ],
+  "title": "Clear rules. Confident business.",
+  "line": "Compliance help without the jargon.",
+  "photo": "legal"
+ },
+ {
+  "name": "Shadow Light",
+  "layout": "hero",
+  "font": "tech",
+  "animation": "fade",
+  "colors": [
+   "#0D0A0A",
+   "#FFFFFF",
+   "#72E0FC",
+   "#04222A"
+  ],
+  "swatches": [
+   [
+    "Obsidian",
+    "#0D0A0A"
+   ],
+   [
+    "Blaze orange",
+    "#F05014"
+   ],
+   [
+    "Glacier",
+    "#72E0FC"
+   ]
+  ],
+  "title": "Ideas that glow in the dark",
+  "line": "A creative studio for bold brands.",
+  "photo": "shadow"
+ },
+ {
+  "name": "Forest Folio",
+  "layout": "bigword",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#032818",
+   "#F2FFF8",
+   "#F97000",
+   "#1C0B00"
+  ],
+  "swatches": [
+   [
+    "Forest",
+    "#032818"
+   ],
+   [
+    "Jungle",
+    "#00AC6A"
+   ],
+   [
+    "Pumpkin",
+    "#F97000"
+   ]
+  ],
+  "title": "NOVA",
+  "line": "Digital work that feels timeless.",
+  "photo": "folio"
+ },
+ {
+  "name": "Silent Style",
+  "layout": "showcase",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#041E3E",
+   "#EAF4FF",
+   "#FF5A60",
+   "#200204"
+  ],
+  "swatches": [
+   [
+    "Egyptian blue",
+    "#041E3E"
+   ],
+   [
+    "Stone blue",
+    "#6398C2"
+   ],
+   [
+    "Scarlet",
+    "#E82C34"
+   ]
+  ],
+  "title": "QUIET FORCE",
+  "line": "Eyewear that speaks for you.",
+  "photo": "style"
+ },
+ {
+  "name": "Spotlight",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "fade",
+  "colors": [
+   "#050305",
+   "#FBF9FB",
+   "#F80878",
+   "#14000A"
+  ],
+  "swatches": [
+   [
+    "Deep black",
+    "#050305"
+   ],
+   [
+    "Bright white",
+    "#FBF9FB"
+   ],
+   [
+    "Sakura",
+    "#F80878"
+   ]
+  ],
+  "title": "Step into the light",
+  "line": "A portrait series about presence.",
+  "photo": "spot"
+ },
+ {
+  "name": "Run Club",
+  "layout": "tiles",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#141418",
+   "#FFFFFF",
+   "#E0FC00",
+   "#101200"
+  ],
+  "swatches": [
+   [
+    "Track black",
+    "#141418"
+   ],
+   [
+    "Race blue",
+    "#103CD0"
+   ],
+   [
+    "Volt",
+    "#E0FC00"
+   ]
+  ],
+  "title": "PACE CREW",
+  "line": "Run further together",
+  "photo": "run"
+ },
+ {
+  "name": "Street Cat",
+  "layout": "tiles",
+  "font": "chunky",
+  "animation": "pop",
+  "colors": [
+   "#F2EADC",
+   "#181818",
+   "#C81810",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Warm ivory",
+    "#F2EADC"
+   ],
+   [
+    "Ink",
+    "#181818"
+   ],
+   [
+    "Rush red",
+    "#E02020"
+   ]
+  ],
+  "title": "DASH CO.",
+  "line": "Streetwear with attitude",
+  "photo": "street"
+ },
+ {
+  "name": "Plum Stories",
+  "layout": "tiles",
+  "font": "editorial",
+  "animation": "float",
+  "colors": [
+   "#482060",
+   "#F0E8FA",
+   "#FCA878",
+   "#2A1004"
+  ],
+  "swatches": [
+   [
+    "Deep plum",
+    "#482060"
+   ],
+   [
+    "Lavender",
+    "#E2D6F0"
+   ],
+   [
+    "Apricot",
+    "#FCA878"
+   ]
+  ],
+  "title": "Reel Stories",
+  "line": "People behind the work",
+  "photo": "plum"
+ },
+ {
+  "name": "Chrome 2000",
+  "layout": "bigword",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#E6E1F5",
+   "#121212",
+   "#1F3FBF",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Chrome lilac",
+    "#E6E1F5"
+   ],
+   [
+    "Black",
+    "#121212"
+   ],
+   [
+    "Cobalt",
+    "#1F3FBF"
+   ]
+  ],
+  "title": "Y2K",
+  "line": "The future looked shiny.",
+  "photo": "chrome"
+ },
+ {
+  "name": "Seoul Festival",
+  "layout": "hero",
+  "font": "friendly",
+  "animation": "float",
+  "colors": [
+   "#24104F",
+   "#FFFFFF",
+   "#FF6FA5",
+   "#2A0414"
+  ],
+  "swatches": [
+   [
+    "Night violet",
+    "#24104F"
+   ],
+   [
+    "White",
+    "#FFFFFF"
+   ],
+   [
+    "Festival pink",
+    "#FF6FA5"
+   ]
+  ],
+  "title": "Lantern Nights",
+  "line": "Music, light and street food.",
+  "photo": "festival"
+ },
+ {
+  "name": "Cyber Grunge",
+  "layout": "showcase",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#0A0A0A",
+   "#F2F2F2",
+   "#B6FF1A",
+   "#0D1400"
+  ],
+  "swatches": [
+   [
+    "Black",
+    "#0A0A0A"
+   ],
+   [
+    "Smoke",
+    "#F2F2F2"
+   ],
+   [
+    "Acid green",
+    "#B6FF1A"
+   ]
+  ],
+  "title": "NOISE CLUB",
+  "line": "Loud art for late nights.",
+  "photo": "grunge"
+ },
+ {
+  "name": "Sport Motion",
+  "layout": "bigword",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#0B57A4",
+   "#FFFFFF",
+   "#FF4B36",
+   "#1F0300"
+  ],
+  "swatches": [
+   [
+    "Race blue",
+    "#0B57A4"
+   ],
+   [
+    "White",
+    "#FFFFFF"
+   ],
+   [
+    "Signal red",
+    "#FF4B36"
+   ]
+  ],
+  "title": "MOVE",
+  "line": "Do it now. Be here.",
+  "photo": "sport"
+ },
+ {
+  "name": "Soft Flow",
+  "layout": "hero",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#031F22",
+   "#F3F6FA",
+   "#F860B8",
+   "#2A0418"
+  ],
+  "swatches": [
+   [
+    "Deep teal",
+    "#031F22"
+   ],
+   [
+    "Ice white",
+    "#F3F6FA"
+   ],
+   [
+    "Magenta",
+    "#F860B8"
+   ]
+  ],
+  "title": "Gentle Motion",
+  "line": "Dance, fabric and light.",
+  "photo": "dance"
+ },
+ {
+  "name": "Brand Boost",
+  "layout": "showcase",
+  "font": "modern",
+  "animation": "slide-side",
+  "colors": [
+   "#F6EEE4",
+   "#050303",
+   "#A03812",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Linen cream",
+    "#F6EEE4"
+   ],
+   [
+    "Deep black",
+    "#050303"
+   ],
+   [
+    "Rust",
+    "#A03812"
+   ]
+  ],
+  "title": "Grow your brand with clear results",
+  "line": "Campaigns that are easy to measure.",
+  "photo": "brand"
+ },
+ {
+  "name": "Summit Rope",
+  "layout": "showcase",
+  "font": "poster",
+  "animation": "slide-up",
+  "colors": [
+   "#040818",
+   "#E9ECE8",
+   "#B5D334",
+   "#101800"
+  ],
+  "swatches": [
+   [
+    "Midnight blue",
+    "#040818"
+   ],
+   [
+    "Moon white",
+    "#E9ECE8"
+   ],
+   [
+    "Leaf lemon",
+    "#B5D334"
+   ]
+  ],
+  "title": "HOLD FAST.",
+  "line": "Rope made for long climbs.",
+  "photo": "rope"
+ },
+ {
+  "name": "Snow Pass",
+  "layout": "bigword",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#48B8F8",
+   "#041C58",
+   "#FFF000",
+   "#041C58"
+  ],
+  "swatches": [
+   [
+    "Baby blue",
+    "#48B8F8"
+   ],
+   [
+    "Indigo navy",
+    "#041C58"
+   ],
+   [
+    "Bumblebee",
+    "#FFF000"
+   ]
+  ],
+  "title": "SNOW",
+  "line": "Fresh slopes open now.",
+  "photo": "snow"
+ },
+ {
+  "name": "Fast Cut",
+  "layout": "hero",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#02050C",
+   "#FFFFFF",
+   "#0898D8",
+   "#00131C"
+  ],
+  "swatches": [
+   [
+    "Midnight black",
+    "#02050C"
+   ],
+   [
+    "White",
+    "#FFFFFF"
+   ],
+   [
+    "Electric blue",
+    "#0898D8"
+   ]
+  ],
+  "title": "Edit as fast as you think",
+  "line": "Simple video editing for creators.",
+  "photo": "edit"
+ },
+ {
+  "name": "Dream House",
+  "layout": "hero",
+  "font": "editorial",
+  "animation": "slide-up",
+  "colors": [
+   "#14244A",
+   "#F0E6D8",
+   "#F8B430",
+   "#241600"
+  ],
+  "swatches": [
+   [
+    "Persian blue",
+    "#14244A"
+   ],
+   [
+    "Cream",
+    "#F0E6D8"
+   ],
+   [
+    "Amber",
+    "#F8B430"
+   ]
+  ],
+  "title": "Picture it. Step inside.",
+  "line": "See your home before it is built.",
+  "photo": "house"
+ },
+ {
+  "name": "Aqua Poster",
+  "layout": "bigword",
+  "font": "chunky",
+  "animation": "float",
+  "colors": [
+   "#7ECCCB",
+   "#1F2038",
+   "#F26A1B",
+   "#1F0C00"
+  ],
+  "swatches": [
+   [
+    "Aqua",
+    "#7ECCCB"
+   ],
+   [
+    "Navy",
+    "#1F2038"
+   ],
+   [
+    "Orange",
+    "#F26A1B"
+   ]
+  ],
+  "title": "SPLASH",
+  "line": "Posters with a playful wave.",
+  "photo": "aqua"
+ },
+ {
+  "name": "Health Buddy",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "fade",
+  "colors": [
+   "#4B22B0",
+   "#FFFFFF",
+   "#F2B45C",
+   "#261300"
+  ],
+  "swatches": [
+   [
+    "Royal purple",
+    "#6A32D8"
+   ],
+   [
+    "White",
+    "#FAFAFA"
+   ],
+   [
+    "Sunglow",
+    "#F2B45C"
+   ]
+  ],
+  "title": "Your daily health partner",
+  "line": "Track sleep, food and movement.",
+  "photo": "health"
+ },
+ {
+  "name": "Kinetic Story",
+  "layout": "bigword",
+  "font": "modern",
+  "animation": "slide-side",
+  "colors": [
+   "#C23E00",
+   "#FFFFFF",
+   "#C8F018",
+   "#142000"
+  ],
+  "swatches": [
+   [
+    "Tangerine",
+    "#F25000"
+   ],
+   [
+    "White",
+    "#FAFAFA"
+   ],
+   [
+    "Lime",
+    "#C8F018"
+   ]
+  ],
+  "title": "MOTION",
+  "line": "Digital stories that move.",
+  "photo": "motion"
+ },
+ {
+  "name": "Creator Sky",
+  "layout": "showcase",
+  "font": "poster",
+  "animation": "slide-up",
+  "colors": [
+   "#7CD8F0",
+   "#07283A",
+   "#F8B8D8",
+   "#3A0A22"
+  ],
+  "swatches": [
+   [
+    "Lagoon blue",
+    "#7CD8F0"
+   ],
+   [
+    "Cloud white",
+    "#FAFAFA"
+   ],
+   [
+    "Bubblegum",
+    "#F8B8D8"
+   ]
+  ],
+  "title": "MADE BY YOU",
+  "line": "Helping creators grow.",
+  "photo": "creator"
+ },
+ {
+  "name": "Lavender Lime",
+  "layout": "tiles",
+  "font": "tech",
+  "animation": "pop",
+  "colors": [
+   "#18161C",
+   "#FFFFFF",
+   "#E4F860",
+   "#181C00"
+  ],
+  "swatches": [
+   [
+    "Ink black",
+    "#18161C"
+   ],
+   [
+    "Lilac",
+    "#C0A8E8"
+   ],
+   [
+    "Lime",
+    "#E4F860"
+   ]
+  ],
+  "title": "orbit",
+  "line": "Brand systems that click",
+  "photo": "orbit"
+ },
+ {
+  "name": "Portal Blue",
+  "layout": "hero",
+  "font": "tech",
+  "animation": "fade",
+  "colors": [
+   "#04081E",
+   "#F4F8FF",
+   "#F87818",
+   "#1C0A00"
+  ],
+  "swatches": [
+   [
+    "Deep navy",
+    "#04081E"
+   ],
+   [
+    "Electric blue",
+    "#0890E0"
+   ],
+   [
+    "Orange",
+    "#F87818"
+   ]
+  ],
+  "title": "Open a new window",
+  "line": "Tools for curious teams.",
+  "photo": "portal"
+ },
+ {
+  "name": "Trust Bank",
+  "layout": "tiles",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#061C5C",
+   "#FFFFFF",
+   "#D4F088",
+   "#101C00"
+  ],
+  "swatches": [
+   [
+    "Tanzanite",
+    "#061C5C"
+   ],
+   [
+    "Sky",
+    "#70C0F8"
+   ],
+   [
+    "Pale lime",
+    "#D4F088"
+   ]
+  ],
+  "title": "Savewell",
+  "line": "Banking made simple",
+  "photo": "bank"
+ },
+ {
+  "name": "Citrus Pop",
+  "layout": "bigword",
+  "font": "poster",
+  "animation": "pop",
+  "colors": [
+   "#B83800",
+   "#FFFFFF",
+   "#DCF040",
+   "#141C00"
+  ],
+  "swatches": [
+   [
+    "Sunset orange",
+    "#F85008"
+   ],
+   [
+    "Forest",
+    "#005838"
+   ],
+   [
+    "Pear",
+    "#DCF040"
+   ]
+  ],
+  "title": "ZING",
+  "line": "A fresh taste of citrus.",
+  "photo": "zing"
+ },
+ {
+  "name": "No Limits",
+  "layout": "hero",
+  "font": "editorial",
+  "animation": "slide-up",
+  "colors": [
+   "#08061C",
+   "#FFFFFF",
+   "#80F0C0",
+   "#002014"
+  ],
+  "swatches": [
+   [
+    "Onyx",
+    "#08061C"
+   ],
+   [
+    "Electric indigo",
+    "#6428F0"
+   ],
+   [
+    "Mint",
+    "#80F0C0"
+   ]
+  ],
+  "title": "Create without limits",
+  "line": "Your ideas, with room to grow.",
+  "photo": "limits"
+ },
+ {
+  "name": "Clear Vision",
+  "layout": "showcase",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#DCECFA",
+   "#052448",
+   "#B81E48",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Ice blue",
+    "#DCECFA"
+   ],
+   [
+    "Teal blue",
+    "#052C58"
+   ],
+   [
+    "Coral",
+    "#F86888"
+   ]
+  ],
+  "title": "Smart ideas, clearly seen",
+  "line": "Insight for better decisions.",
+  "photo": "vision"
+ },
+ {
+  "name": "Velvet Perfume",
+  "layout": "tiles",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#2A0812",
+   "#F6E7D2",
+   "#C85A38",
+   "#1A0500"
+  ],
+  "swatches": [
+   [
+    "Burgundy",
+    "#2A0812"
+   ],
+   [
+    "Champagne",
+    "#F2DFC4"
+   ],
+   [
+    "Burnt orange",
+    "#C85A38"
+   ]
+  ],
+  "title": "Maison",
+  "line": "A scent to remember",
+  "photo": "perfume"
+ },
+ {
+  "name": "Olive Eyewear",
+  "layout": "tiles",
+  "font": "tech",
+  "animation": "slide-up",
+  "colors": [
+   "#101010",
+   "#F4F4EC",
+   "#CC8418",
+   "#170D00"
+  ],
+  "swatches": [
+   [
+    "Ink black",
+    "#101010"
+   ],
+   [
+    "Olive",
+    "#28300C"
+   ],
+   [
+    "Amber gold",
+    "#CC8418"
+   ]
+  ],
+  "title": "Verde",
+  "line": "Frames with character",
+  "photo": "olive"
+ },
+ {
+  "name": "Burger Club",
+  "layout": "tiles",
+  "font": "chunky",
+  "animation": "pop",
+  "colors": [
+   "#08287A",
+   "#FFF1D2",
+   "#D01810",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Deep blue",
+    "#08287A"
+   ],
+   [
+    "Warm cream",
+    "#F8E8C8"
+   ],
+   [
+    "Chili red",
+    "#D01810"
+   ]
+  ],
+  "title": "Crunch",
+  "line": "Stacked and fresh",
+  "photo": "burger"
+ },
+ {
+  "name": "Team Move",
+  "layout": "tiles",
+  "font": "poster",
+  "animation": "slide-side",
+  "colors": [
+   "#282A2E",
+   "#D4E2F4",
+   "#F8687C",
+   "#2A040A"
+  ],
+  "swatches": [
+   [
+    "Graphite",
+    "#282A2E"
+   ],
+   [
+    "Mist blue",
+    "#C8D8EC"
+   ],
+   [
+    "Coral pink",
+    "#F8687C"
+   ]
+  ],
+  "title": "ALL IN",
+  "line": "Train as one team",
+  "photo": "team"
+ },
+ {
+  "name": "Blue Cafe",
+  "layout": "tiles",
+  "font": "chunky",
+  "animation": "float",
+  "colors": [
+   "#EEE9DC",
+   "#0B3C72",
+   "#F87030",
+   "#1F0A00"
+  ],
+  "swatches": [
+   [
+    "Oat cream",
+    "#E8E2D4"
+   ],
+   [
+    "Coffee blue",
+    "#1880D0"
+   ],
+   [
+    "Tangerine",
+    "#F87030"
+   ]
+  ],
+  "title": "Brew",
+  "line": "Slow mornings, good cups",
+  "photo": "cafe"
+ },
+ {
+  "name": "Coral Market",
+  "layout": "tiles",
+  "font": "friendly",
+  "animation": "pop",
+  "colors": [
+   "#F8EACB",
+   "#3A1430",
+   "#E8483A",
+   "#1A0300"
+  ],
+  "swatches": [
+   [
+    "Butter cream",
+    "#F4E6C4"
+   ],
+   [
+    "Coral",
+    "#F04C3C"
+   ],
+   [
+    "Plum",
+    "#48203C"
+   ]
+  ],
+  "title": "Comet",
+  "line": "Bags full of color",
+  "photo": "market"
+ },
+ {
+  "name": "App Wave",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "slide-side",
+  "colors": [
+   "#08080F",
+   "#FFFFFF",
+   "#1C5CF8",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Charcoal",
+    "#1C1C28"
+   ],
+   [
+    "Royal blue",
+    "#0850F8"
+   ],
+   [
+    "Tangerine",
+    "#F87828"
+   ]
+  ],
+  "title": "Shape your content",
+  "line": "Edit and publish from one app.",
+  "photo": "app"
+ },
+ {
+  "name": "Mind Motion",
+  "layout": "hero",
+  "font": "tech",
+  "animation": "fade",
+  "colors": [
+   "#E9E9EE",
+   "#16102A",
+   "#4A30E8",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Marshmallow",
+    "#EEEEF0"
+   ],
+   [
+    "Violet",
+    "#5038F8"
+   ],
+   [
+    "Pink",
+    "#F860C8"
+   ]
+  ],
+  "title": "See your ideas move",
+  "line": "Turn thoughts into motion.",
+  "photo": "mind"
+ },
+ {
+  "name": "Global Talent",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#08123A",
+   "#EFFFFD",
+   "#70F8E8",
+   "#022420"
+  ],
+  "swatches": [
+   [
+    "Aqua jade",
+    "#70F8E8"
+   ],
+   [
+    "Abyss",
+    "#101844"
+   ],
+   [
+    "Baby pink",
+    "#F8B8D0"
+   ]
+  ],
+  "title": "Hire talent anywhere",
+  "line": "Build your team across borders.",
+  "photo": "talent"
+ },
+ {
+  "name": "Star Signal",
+  "layout": "tiles",
+  "font": "editorial",
+  "animation": "float",
+  "colors": [
+   "#8A180F",
+   "#F6F2EA",
+   "#D8B0F8",
+   "#200A30"
+  ],
+  "swatches": [
+   [
+    "Velvet red",
+    "#982018"
+   ],
+   [
+    "Starlight",
+    "#F0ECE0"
+   ],
+   [
+    "Lilac",
+    "#D8B0F8"
+   ]
+  ],
+  "title": "cosmic",
+  "line": "Read your own sky",
+  "photo": "stars"
+ },
+ {
+  "name": "Open Doors",
+  "layout": "tiles",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#1F4470",
+   "#F7EEEC",
+   "#F88028",
+   "#1F0B00"
+  ],
+  "swatches": [
+   [
+    "Blue hour",
+    "#285088"
+   ],
+   [
+    "Porcelain",
+    "#F4E8E8"
+   ],
+   [
+    "Solar orange",
+    "#D85010"
+   ]
+  ],
+  "title": "Open",
+  "line": "A new way in",
+  "photo": "doors"
+ },
+ {
+  "name": "Merlot Dawn",
+  "layout": "tiles",
+  "font": "editorial",
+  "animation": "fade",
+  "colors": [
+   "#470A0A",
+   "#FCE9DA",
+   "#F8D460",
+   "#241A00"
+  ],
+  "swatches": [
+   [
+    "Merlot",
+    "#500808"
+   ],
+   [
+    "Ember",
+    "#E05830"
+   ],
+   [
+    "Daybreak",
+    "#F8D460"
+   ]
+  ],
+  "title": "Dawn",
+  "line": "Start warm, stay bright",
+  "photo": "dawn"
+ },
+ {
+  "name": "Human Tech",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "fade",
+  "colors": [
+   "#030303",
+   "#FBF8F4",
+   "#E8500C",
+   "#160500"
+  ],
+  "swatches": [
+   [
+    "Space black",
+    "#030303"
+   ],
+   [
+    "Mellow white",
+    "#FBF8F4"
+   ],
+   [
+    "Burnt orange",
+    "#C84808"
+   ]
+  ],
+  "title": "Made for people",
+  "line": "Technology with a human side.",
+  "photo": "future"
+ },
+ {
+  "name": "Court Focus",
+  "layout": "hero",
+  "font": "tech",
+  "animation": "slide-side",
+  "colors": [
+   "#08263F",
+   "#F6F8FC",
+   "#D0F800",
+   "#131900"
+  ],
+  "swatches": [
+   [
+    "Cyan navy",
+    "#08263F"
+   ],
+   [
+    "Ghost white",
+    "#F6F8FC"
+   ],
+   [
+    "Neon pear",
+    "#D0F800"
+   ]
+  ],
+  "title": "Focus. Practice. Win.",
+  "line": "Coaching for serious players.",
+  "photo": "court"
+ },
+ {
+  "name": "Secure Peak",
+  "layout": "hero",
+  "font": "modern",
+  "animation": "slide-up",
+  "colors": [
+   "#F8F8F5",
+   "#070707",
+   "#1450C8",
+   "#FFFFFF"
+  ],
+  "swatches": [
+   [
+    "Ivory",
+    "#F8F8F5"
+   ],
+   [
+    "Coal",
+    "#070707"
+   ],
+   [
+    "Royal blue",
+    "#1450C8"
+   ]
+  ],
+  "title": "Safety built for AI",
+  "line": "Protect what you create.",
+  "photo": "peak"
+ }
+]

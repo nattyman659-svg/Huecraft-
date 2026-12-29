@@ -1,0 +1,22 @@
+:root{--page:#F8F8F5;--ink:#070707;--brand:#1450C8}
+body{margin:auto;max-width:1000px;padding:16px;background:var(--page);color:var(--ink);font-family:system-ui,sans-serif}
+header{display:flex;justify-content:space-between;font-weight:700}
+a{color:var(--brand);text-decoration:none}
+[hidden]{display:none!important}
+#welcome{text-align:center;padding:60px 0}
+#welcome h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.05;letter-spacing:-.03em}
+.chips{display:flex;justify-content:center;gap:10px}
+.chips i{width:64px;height:90px;border-radius:14px;background:var(--brand);animation:float 3s ease-in-out infinite}
+.chips i:nth-child(2){background:#F8687C;animation-delay:.3s}
+.chips i:nth-child(3){background:#D0F800;animation-delay:.6s}
+.go{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:30px;padding:12px 24px;font:inherit;cursor:pointer;margin:8px 0}
+#search{width:100%;box-sizing:border-box;padding:12px;margin:16px 0;border:1px solid #bbb;border-radius:10px;font:inherit}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{border:0;border-radius:14px;padding:0;overflow:hidden;cursor:pointer;background:#fff;color:#070707;font:inherit;box-shadow:0 0 0 1px #ddd}
+.card:hover,.card:focus-visible{box-shadow:0 0 0 3px var(--brand)}
+.card span{display:flex;height:90px}
+.card span i{flex:1}
+.card b{display:block;padding:10px}
+#colors{display:flex;gap:10px}
+#colors button{flex:1;height:130px;border:0;border-radius:12px;padding:10px;text-align:left;vertical-align:bottom;font:inherit;font-size:.85rem;cursor:pointer;box-shadow:0 0 0 1px #8884}
+pre{background:#fff;color:#070707;padding:14px;border-radius:10px;overflow:auto}

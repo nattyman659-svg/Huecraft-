@@ -1,35 +1,47 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Huecraft: find your web style</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="animations.css">
-<link rel="stylesheet" href="main.css">
-</head>
-<body>
-<header><a href="#">Huecraft</a><a href="#designs">Designs</a></header>
-<section id="welcome">
-  <div class="chips"><i></i><i></i><i></i></div>
-  <h1>Find the colors your website deserves</h1>
-  <p>Pick a design, watch three colors build it, then copy the CSS.</p>
-  <a class="go" href="#designs">Explore designs</a>
-</section>
-<section id="designs" hidden>
-  <input id="search" type="search" placeholder="Search by name or color" aria-label="Search designs">
-  <div id="grid"></div>
-</section>
-<section id="detail" hidden>
-  <a href="#designs">Back to designs</a>
-  <h2 id="name"></h2>
-  <div id="colors"></div>
-  <p>Tap a color to copy its code.</p>
-  <div id="preview"></div>
-  <button class="go" id="copy">Copy CSS</button>
-  <pre id="code"></pre>
-</section>
-<script src="layouts.js"></script>
-<script src="main.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Huecraft: find your web style</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#">Huecraft</a>
+      <a href="#designs">Designs</a>
+    </header>
+
+    <section id="welcome">
+      <div class="chips"><i></i><i></i><i></i></div>
+      <h1>Find the colors your website deserves</h1>
+      <p>Pick a design, watch three colors build it, then copy the CSS.</p>
+      <a class="go" href="#designs">Explore designs</a>
+    </section>
+
+    <section id="designs" hidden>
+      <input
+        id="search"
+        type="search"
+        placeholder="Search by name or color"
+        aria-label="Search designs"
+      />
+      <div id="grid"></div>
+    </section>
+
+    <section id="detail" hidden>
+      <a href="#designs">Back to designs</a>
+      <h2 id="name"></h2>
+      <div id="colors"></div>
+      <p>Tap a color to copy its code.</p>
+      <div id="preview"></div>
+      <button class="go" id="copy">Copy CSS</button>
+      <pre id="code"></pre>
+    </section>
+
+    <script src="layouts.js"></script>
+    <script src="main.js"></script>
+  </body>
 </html>

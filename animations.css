@@ -1,12 +1,68 @@
-.fade .d-main>*,.fade .d-boxes{animation:fade 1.2s both}
-.slide-up .d-main>*,.slide-up .d-boxes{animation:up .8s both}
-.slide-side .d-main>*,.slide-side .d-boxes{animation:side .8s both}
-.pop .d-main>*,.pop .d-boxes i{animation:pop .6s cubic-bezier(.3,1.6,.5,1) both}
-.float .d-main>*{animation:fade 1s both}
-.float .d-shape,.float .d-badge,.float .d-boxes i{animation:float 3s ease-in-out infinite}
-@keyframes fade{from{opacity:0}}
-@keyframes up{from{opacity:0;translate:0 40px}}
-@keyframes side{from{opacity:0;translate:-60px 0}}
-@keyframes pop{from{opacity:0;scale:.5}}
-@keyframes float{50%{translate:0 -14px}}
-@media(prefers-reduced-motion:reduce){.design *{animation:none!important}}
+.fade .d-main > *,
+.fade .d-boxes {
+  animation: fade 1.2s both;
+}
+
+.slide-up .d-main > *,
+.slide-up .d-boxes {
+  animation: up 0.8s both;
+}
+
+.slide-side .d-main > *,
+.slide-side .d-boxes {
+  animation: side 0.8s both;
+}
+
+.pop .d-main > *,
+.pop .d-boxes i {
+  animation: pop 0.6s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+
+.float .d-main > * {
+  animation: fade 1s both;
+}
+
+.float .d-shape,
+.float .d-badge,
+.float .d-boxes i {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes up {
+  from {
+    opacity: 0;
+    translate: 0 40px;
+  }
+}
+
+@keyframes side {
+  from {
+    opacity: 0;
+    translate: -60px 0;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    scale: 0.5;
+  }
+}
+
+@keyframes float {
+  50% {
+    translate: 0 -14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .design * {
+    animation: none !important;
+  }
+}

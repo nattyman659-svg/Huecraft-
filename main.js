@@ -141,7 +141,7 @@ function route() {
   $("home").hidden = hash === "designs" || !!designs[index];
   $("designs").hidden = hash !== "designs";
   $("detail").hidden = !designs[index];
-
+document.body.classList.toggle('on-home', !$('home').hidden);
   if (designs[index]) {
     open(index);
   }

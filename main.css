@@ -83,14 +83,6 @@ header {
   transform: translateY(-1px);
 }
 
-#home {
-  text-align: center;
-  padding: 30px 16px 60px;
-  border-radius: 24px;
-  background:
-    linear-gradient(#041e3ecc, #041e3ee6),
-    url("images/home-bg.jpg") center / cover;
-}
 
 #home .logo {
   width: min(300px, 70%);
@@ -235,3 +227,19 @@ pre {
   border-radius: 12px;
   overflow: auto;
 }
+
+body.on-home{background:#031f22;min-height:100vh}
+#home{min-height:calc(100vh - 90px);display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.flow{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#031f22}
+.flow i{position:absolute;width:90vmax;height:22vmax;border-radius:50%;filter:blur(45px);animation:flow 12s ease-in-out infinite alternate}
+.flow i:nth-child(1){background:#f860b8;top:22%;left:-20%;rotate:-24deg}
+.flow i:nth-child(2){background:#1b8a86;top:48%;left:25%;rotate:18deg;animation-delay:-4s}
+.flow i:nth-child(3){background:#dfe9f2;opacity:.35;top:8%;left:35%;height:9vmax;rotate:-12deg;animation-delay:-8s}
+@keyframes flow{to{translate:12vw -8vh;scale:1.2 .8}}
+#home h1{display:flex;flex-direction:column;margin:auto 0;font:500 clamp(4rem,15vw,11rem)/1 'Inter Tight',system-ui,sans-serif;letter-spacing:-.04em;text-transform:uppercase}
+.w1{align-self:flex-start}
+.w2{align-self:center}
+.w3{align-self:flex-end;font:italic 400 1.2em/1 'Instrument Serif',Georgia,serif;text-transform:none;color:#ff8fd0;padding-right:.1em}
+.intro{max-width:280px;text-shadow:0 1px 6px #000a}
+.brand img{width:34px;height:34px;object-fit:contain}
+@media(prefers-reduced-motion:reduce){.flow i{animation:none}}

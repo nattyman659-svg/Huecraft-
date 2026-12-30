@@ -1,128 +1,97 @@
-const $ = (id) => document.getElementById(id);
+const $ = id => document.getElementById(id);
+let designs = [], fonts = {}, order = [], found = [], shown = 0, current = 0;
 
-let designs = [];
-let fonts = {};
-
-const swatches = (design) =>
-  design.swatches || [
-    ["Background", design.colors[0]],
-    ["Text", design.colors[1]],
-    ["Accent", design.colors[2]],
-  ];
-
-const ink = (hex) => {
-  const [r, g, b] = [1, 3, 5].map((i) =>
-    parseInt(hex.slice(i, i + 2), 16),
-  );
-
-  return r * 0.299 + g * 0.587 + b * 0.114 > 140 ? "#000" : "#fff";
+const swatches = d => d.swatches || [['Background', d.colors[0]], ['Text', d.colors[1]], ['Accent', d.colors[2]]];
+const ink = hex => {
+  const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
+  return r * .299 + g * .587 + b * .114 > 140 ? '#000' : '#fff';
 };
-
-function open(design) {
-  renderDesign(design, fonts, $("preview"));
-  $("name").textContent = design.name;
-  $("colors").innerHTML = "";
-
-  swatches(design).forEach(([name, hex]) => {
-    const button = document.createElement("button");
-    button.textContent = `${name} ${hex}`;
-    button.style.background = hex;
-    button.style.color = ink(hex);
-    button.onclick = async () => {
-      try {
-        await navigator.clipboard.writeText(hex);
-        button.textContent = `${name} copied`;
-      } catch {
-        button.textContent = `${name} ${hex}`;
-      }
-    };
-
-    $("colors").append(button);
-  });
-
-  const [bg, text, accent, on] = design.colors;
-  const font = fonts[design.font];
-
-  $("code").textContent = `:root {
-  --bg: ${bg};
-  --text: ${text};
-  --accent: ${accent};
-  --on-accent: ${on};
-  --title-font: '${font.title}', sans-serif;
-  --body-font: '${font.body}', sans-serif;
-}`;
-  $("copy").textContent = "Copy CSS";
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); return true; }
+  catch { return false; }
 }
 
-function list(query = "") {
-  $("grid").innerHTML = "";
+// shrink each 800px sample website to fit its card
+const sizer = new ResizeObserver(list => list.forEach(e => {
+  e.target.firstChild.style.transform = `scale(${e.contentRect.width / 800})`;
+}));
 
-  designs.forEach((design, index) => {
-    const words = (
-      design.name +
-      " " +
-      swatches(design)
-        .map((swatch) => swatch[0])
-        .join(" ")
-    ).toLowerCase();
-
-    if (!words.includes(query.toLowerCase())) {
-      return;
-    }
-
-    const card = document.createElement("button");
-    card.className = "card";
-    card.innerHTML = `<span>${design.colors
-      .slice(0, 3)
-      .map((color) => `<i style="background:${color}"></i>`)
-      .join("")}</span><b>${design.name}</b>`;
-    card.onclick = () => {
-      location.hash = "design-" + index;
-    };
-
-    $("grid").append(card);
+function loadMore() {
+  found.slice(shown, shown + 10).forEach(i => {
+    const d = designs[i], card = document.createElement('div');
+    card.className = 'card';
+    card.innerHTML = `<div class="thumb" inert><div></div></div><b></b><a href="#design-${i}"></a>`;
+    renderDesign(d, fonts, card.querySelector('.thumb > div'));
+    card.querySelector('b').textContent = d.name;
+    card.querySelector('a').setAttribute('aria-label', 'Open ' + d.name);
+    $('grid').append(card);
+    sizer.observe(card.querySelector('.thumb'));
   });
+  shown += 10;
+  $('more').hidden = shown >= found.length;
+}
+
+function search(q = '') {
+  found = order.filter(i => (designs[i].name + ' ' + swatches(designs[i]).map(s => s[0]).join(' '))
+    .toLowerCase().includes(q.toLowerCase()));
+  sizer.disconnect();
+  $('grid').innerHTML = found.length ? '' : '<p>No designs found.</p>';
+  shown = 0;
+  loadMore();
+}
+
+function open(i) {
+  current = i;
+  const d = designs[i], f = fonts[d.font];
+  $('name').textContent = d.name;
+  renderDesign(d, fonts, $('preview'));
+  $('colors').innerHTML = '';
+  swatches(d).forEach(([name, hex]) => {
+    const card = document.createElement('div');
+    card.className = 'color';
+    card.style.background = hex;
+    card.style.color = ink(hex);
+    card.innerHTML = `<span>${name}</span><hr><button>${hex} · Copy</button>`;
+    const b = card.querySelector('button');
+    card.onclick = async () => {
+      b.textContent = await copy(hex) ? 'Copied!' : hex;
+      setTimeout(() => b.textContent = `${hex} · Copy`, 1500);
+    };
+    $('colors').append(card);
+  });
+  const [bg, text, accent, on] = d.colors;
+  $('code').textContent = `:root {\n  --bg: ${bg};\n  --text: ${text};\n  --accent: ${accent};\n  --on-accent: ${on};\n  --title-font: '${f.title}', sans-serif;\n  --body-font: '${f.body}', sans-serif;\n}`;
+  $('copy').textContent = 'Copy CSS';
+}
+
+function step(n) {
+  const at = order.indexOf(current);
+  location.hash = 'design-' + order[(at + n + order.length) % order.length];
 }
 
 function route() {
-  const hash = location.hash.slice(1);
-  const design = hash.startsWith("design-") && designs[hash.slice(7)];
-
-  $("welcome").hidden = !!hash;
-  $("designs").hidden = hash !== "designs";
-  $("detail").hidden = !design;
-
-  if (design) {
-    open(design);
-  }
-
+  const h = location.hash.slice(1);
+  const i = h.startsWith('design-') ? Number(h.slice(7)) : -1;
+  $('home').hidden = h === 'designs' || !!designs[i];
+  $('designs').hidden = h !== 'designs';
+  $('detail').hidden = !designs[i];
+  if (designs[i]) open(i);
   scrollTo(0, 0);
 }
 
-$("search").oninput = (event) => list(event.target.value);
-$("copy").onclick = async () => {
-  try {
-    await navigator.clipboard.writeText($("code").textContent);
-    $("copy").textContent = "Copied";
-  } catch {
-    $("copy").textContent = "Select the code and copy it";
-  }
+$('more').onclick = loadMore;
+$('search').oninput = e => search(e.target.value);
+$('prev').onclick = () => step(-1);
+$('next').onclick = () => step(1);
+$('copy').onclick = async () => {
+  $('copy').textContent = await copy($('code').textContent) ? 'Copied!' : 'Select the code and copy it';
 };
+addEventListener('hashchange', route);
 
-addEventListener("hashchange", route);
-
-Promise.all(
-  ["designs.json", "fonts.json"].map((file) =>
-    fetch(file).then((response) => response.json()),
-  ),
-)
-  .then(([loadedDesigns, loadedFonts]) => {
-    designs = loadedDesigns;
-    fonts = loadedFonts;
-    list();
-    route();
-  })
-  .catch(() => {
-    $("welcome").querySelector("p").textContent =
-      "Open this page with Live Server to load the designs.";
-  });
+Promise.all(['designs.json', 'fonts.json'].map(f => fetch(f).then(r => r.json()))).then(([d, f]) => {
+  designs = d; fonts = f;
+  // designs made from your videos come first
+  order = d.map((_, i) => i).sort((a, b) => !!d[b].swatches - !!d[a].swatches);
+  search();
+  route();
+}).catch(() => { $('home').querySelector('p').textContent = 'Open this page with Live Server to load the designs.'; });

@@ -1,30 +1,30 @@
 {
-  "modern": {
-    "title": "Unbounded",
-    "body": "Inter"
-  },
-  "poster": {
-    "title": "Anton",
-    "body": "Inter"
-  },
-  "elegant": {
-    "title": "Playfair Display",
-    "body": "Lato"
-  },
-  "friendly": {
-    "title": "Fredoka",
-    "body": "Nunito"
-  },
-  "tech": {
-    "title": "Space Grotesk",
-    "body": "DM Sans"
-  },
-  "chunky": {
-    "title": "Lilita One",
-    "body": "Nunito"
-  },
-  "editorial": {
-    "title": "Instrument Serif",
-    "body": "Inter"
-  }
+ "modern": {
+  "title": "Unbounded",
+  "body": "Inter"
+ },
+ "poster": {
+  "title": "Anton",
+  "body": "Inter"
+ },
+ "elegant": {
+  "title": "Playfair Display",
+  "body": "Lato"
+ },
+ "friendly": {
+  "title": "Fredoka",
+  "body": "Nunito"
+ },
+ "tech": {
+  "title": "Space Grotesk",
+  "body": "DM Sans"
+ },
+ "chunky": {
+  "title": "Lilita One",
+  "body": "Nunito"
+ },
+ "editorial": {
+  "title": "Instrument Serif",
+  "body": "Inter"
+ }
 }

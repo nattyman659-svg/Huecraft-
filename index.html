@@ -1,47 +1,42 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Huecraft: find your web style</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="animations.css" />
-    <link rel="stylesheet" href="main.css" />
-  </head>
-  <body>
-    <header>
-      <a href="#">Huecraft</a>
-      <a href="#designs">Designs</a>
-    </header>
-
-    <section id="welcome">
-      <div class="chips"><i></i><i></i><i></i></div>
-      <h1>Find the colors your website deserves</h1>
-      <p>Pick a design, watch three colors build it, then copy the CSS.</p>
-      <a class="go" href="#designs">Explore designs</a>
-    </section>
-
-    <section id="designs" hidden>
-      <input
-        id="search"
-        type="search"
-        placeholder="Search by name or color"
-        aria-label="Search designs"
-      />
-      <div id="grid"></div>
-    </section>
-
-    <section id="detail" hidden>
-      <a href="#designs">Back to designs</a>
-      <h2 id="name"></h2>
-      <div id="colors"></div>
-      <p>Tap a color to copy its code.</p>
-      <div id="preview"></div>
-      <button class="go" id="copy">Copy CSS</button>
-      <pre id="code"></pre>
-    </section>
-
-    <script src="layouts.js"></script>
-    <script src="main.js"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huecraft: Website Theme Suggestor</title>
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="animations.css">
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#"><img src="images/icon.png" alt="">Huecraft</a>
+  <nav><a class="btn ghost" href="#">Home</a><a class="btn" href="#designs">Designs</a></nav>
+</header>
+<main>
+  <section id="home">
+    <img class="logo" src="images/logo.png" alt="Huecraft, website theme suggestor">
+    <h1>Find the colors your website deserves</h1>
+    <p>Browse sample websites, pick one and copy its colors.</p>
+    <a class="btn" href="#designs">Explore designs</a>
+  </section>
+  <section id="designs" hidden>
+    <input id="search" type="search" placeholder="Search by name or color" aria-label="Search designs">
+    <div id="grid"></div>
+    <div class="bar"><button class="btn" id="more">Load more</button></div>
+  </section>
+  <section id="detail" hidden>
+    <div class="bar"><a class="btn ghost" href="#designs">← Back</a><a class="btn ghost" href="#">Home</a></div>
+    <h2 id="name"></h2>
+    <div id="preview"></div>
+    <div class="bar"><button class="btn" id="prev">← Previous</button><button class="btn" id="next">Next →</button></div>
+    <div id="colors"></div>
+    <div class="bar"><button class="btn" id="copy">Copy CSS</button></div>
+    <pre id="code"></pre>
+  </section>
+</main>
+<script src="layouts.js"></script>
+<script src="main.js"></script>
+</body>
 </html>

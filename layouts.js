@@ -41,7 +41,7 @@ function nextType(img) {
   if (img.src.endsWith('.png')) { img.classList.remove('cutout'); img.src = img.src.replace(/png$/, 'jpg'); }
   else img.remove();
 }
-const PIC = n => `<div class="d-pic"><img class="cutout" src="images/${n}.png" alt="" onerror="nextType(this)"></div>`;
+const PIC = n => `<div class="d-pic"><img class="cutout" loading="lazy" decoding="async" src="images/${n}.png" alt="" onerror="nextType(this)"></div>`;
 const HEAD = d => `<h2>${d.title}</h2><p>${d.line}</p>`;
 
 LAYOUTS.tiles = d => NAV + `<div class="d-main d-tiles"><div class="d-word">${d.title}</div>${PIC(d.photo+'-1')}${PIC(d.photo+'-2')}${PIC(d.photo+'-3')}<div class="d-word d-alt">${d.line}</div>${PIC(d.photo+'-4')}</div>`;

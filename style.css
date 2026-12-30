@@ -1,277 +1,48 @@
-.design {
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--body), sans-serif;
-  padding: 24px;
-  min-height: 460px;
-  border-radius: 14px;
-  overflow: hidden;
-  box-sizing: border-box;
-}
+.design{background:var(--bg);color:var(--text);font-family:var(--body),sans-serif;padding:24px;min-height:460px;border-radius:14px;overflow:hidden;box-sizing:border-box}
+.design h2{font-family:var(--title),sans-serif;font-size:clamp(2rem,6vw,4rem);line-height:1.1;margin:0 0 12px}
+.d-nav{display:flex;justify-content:space-between;align-items:center}
+.d-btn{background:var(--accent);color:var(--on);border:0;border-radius:30px;padding:10px 20px;font:inherit;cursor:pointer}
+.d-main{margin-top:48px}
+.center,.poster{text-align:center}
+.d-boxes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+.d-boxes i{height:100px;background:var(--accent);border-radius:14px}
+.d-boxes i:nth-child(2){opacity:.6}
+.d-boxes i:nth-child(3){opacity:.3}
+.d-two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.d-shape{aspect-ratio:1;background:var(--accent);border-radius:40% 60% 55% 45%}
+.poster h2{text-transform:uppercase;font-size:clamp(3rem,11vw,7rem)}
+.d-badge{display:inline-block;background:var(--accent);color:var(--on);border-radius:50%;padding:36px 22px;rotate:-10deg;margin-top:10px}
+.cards .d-boxes i{height:180px}
+.d-side{border-left:10px solid var(--accent);padding-left:24px;min-height:410px}
+@media(max-width:600px){.d-two{grid-template-columns:1fr}}
+.magazine h2{font-size:clamp(2.5rem,9vw,6rem);border-bottom:4px solid var(--text);padding-bottom:12px}
+.magazine .d-boxes{grid-template-columns:2fr 1fr 1fr}
+.magazine .d-boxes i{height:150px;border-radius:0}
+.design.glass{background:radial-gradient(circle at 15% 20%,var(--accent),transparent 40%),radial-gradient(circle at 85% 85%,var(--accent),transparent 45%),var(--bg)}
+.d-glass{background:color-mix(in srgb,var(--bg) 80%,transparent);border:1px solid var(--accent);border-radius:24px;padding:32px;text-align:center;max-width:620px;margin-inline:auto}
+.d-pic{position:relative;overflow:hidden;border-radius:12px;min-height:110px;background:linear-gradient(135deg,var(--accent),var(--bg))}
+.d-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.d-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.d-tiles>*{min-height:170px}
+.d-word{font-family:var(--title);font-size:clamp(1.2rem,4vw,2.4rem);background:var(--accent);color:var(--on);border-radius:12px;display:grid;place-items:center;text-align:center;padding:8px}
+.d-alt{background:var(--text);color:var(--bg);font-size:1.1rem}
+.d-blocks{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;align-items:end;margin-top:30px}
+.d-blocks i{background:linear-gradient(var(--accent),transparent);border-radius:8px;animation:up .8s both}
+.d-bigword{text-align:center;margin-top:20px}
+.design .d-bigword h2{font-size:clamp(3rem,15vw,9rem);color:var(--accent);margin-bottom:-30px}
+.d-bigword .d-pic{width:min(300px,70%);height:300px;margin:auto}
+.d-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.d-thumbs .d-pic{min-height:70px}
+.d-two .d-pic{min-height:220px}
+.d-two .d-thumbs .d-pic{min-height:70px}
+.design.hero{position:relative;min-height:520px}
+.hero>.d-pic{position:absolute;inset:0;border-radius:0}
+.hero>.d-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,var(--bg))}
+.hero>.d-nav,.hero>.d-main{position:relative}
+.hero .d-bottom{margin-top:220px}
+/* color steps: 1 = background, 2 = text and photos, 3 = accent */
+.design.s1 .d-main,.design.s1 .d-nav,.design.s1 .d-blocks{opacity:.12}
+.design>*{transition:opacity .6s}
 
-.design h2 {
-  font-family: var(--title), sans-serif;
-  font-size: clamp(2rem, 6vw, 4rem);
-  line-height: 1.1;
-  margin: 0 0 12px;
-}
-
-.d-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.d-btn {
-  background: var(--accent);
-  color: var(--on);
-  border: 0;
-  border-radius: 30px;
-  padding: 10px 20px;
-  font: inherit;
-  cursor: pointer;
-}
-
-.d-main {
-  margin-top: 48px;
-}
-
-.center,
-.poster {
-  text-align: center;
-}
-
-.d-boxes {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 32px;
-}
-
-.d-boxes i {
-  height: 100px;
-  background: var(--accent);
-  border-radius: 14px;
-}
-
-.d-boxes i:nth-child(2) {
-  opacity: 0.6;
-}
-
-.d-boxes i:nth-child(3) {
-  opacity: 0.3;
-}
-
-.d-two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  align-items: center;
-}
-
-.d-shape {
-  aspect-ratio: 1;
-  background: var(--accent);
-  border-radius: 40% 60% 55% 45%;
-}
-
-.poster h2 {
-  text-transform: uppercase;
-  font-size: clamp(3rem, 11vw, 7rem);
-}
-
-.d-badge {
-  display: inline-block;
-  background: var(--accent);
-  color: var(--on);
-  border-radius: 50%;
-  padding: 36px 22px;
-  rotate: -10deg;
-  margin-top: 10px;
-}
-
-.cards .d-boxes i {
-  height: 180px;
-}
-
-.d-side {
-  border-left: 10px solid var(--accent);
-  padding-left: 24px;
-  min-height: 410px;
-}
-
-@media (max-width: 600px) {
-  .d-two {
-    grid-template-columns: 1fr;
-  }
-}
-
-.magazine h2 {
-  font-size: clamp(2.5rem, 9vw, 6rem);
-  border-bottom: 4px solid var(--text);
-  padding-bottom: 12px;
-}
-
-.magazine .d-boxes {
-  grid-template-columns: 2fr 1fr 1fr;
-}
-
-.magazine .d-boxes i {
-  height: 150px;
-  border-radius: 0;
-}
-
-.design.glass {
-  background:
-    radial-gradient(circle at 15% 20%, var(--accent), transparent 40%),
-    radial-gradient(circle at 85% 85%, var(--accent), transparent 45%),
-    var(--bg);
-}
-
-.d-glass {
-  background: color-mix(in srgb, var(--bg) 80%, transparent);
-  border: 1px solid var(--accent);
-  border-radius: 24px;
-  padding: 32px;
-  text-align: center;
-  max-width: 620px;
-  margin-inline: auto;
-}
-
-.d-pic {
-  position: relative;
-  overflow: hidden;
-  border-radius: 12px;
-  min-height: 110px;
-  background: linear-gradient(135deg, var(--accent), var(--bg));
-}
-
-.d-pic img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.d-tiles {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.d-tiles > * {
-  min-height: 170px;
-}
-
-.d-word {
-  font-family: var(--title);
-  font-size: clamp(1.2rem, 4vw, 2.4rem);
-  background: var(--accent);
-  color: var(--on);
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 8px;
-}
-
-.d-alt {
-  background: var(--text);
-  color: var(--bg);
-  font-size: 1.1rem;
-}
-
-.d-blocks {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 4px;
-  align-items: end;
-  margin-top: 30px;
-}
-
-.d-blocks i {
-  background: linear-gradient(var(--accent), transparent);
-  border-radius: 8px;
-  animation: up 0.8s both;
-}
-
-.d-bigword {
-  text-align: center;
-  margin-top: 20px;
-}
-
-.design .d-bigword h2 {
-  font-size: clamp(3rem, 15vw, 9rem);
-  color: var(--accent);
-  margin-bottom: -30px;
-}
-
-.d-bigword .d-pic {
-  width: min(300px, 70%);
-  height: 300px;
-  margin: auto;
-}
-
-.d-thumbs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.d-thumbs .d-pic {
-  min-height: 70px;
-}
-
-.d-two .d-pic {
-  min-height: 220px;
-}
-
-.d-two .d-thumbs .d-pic {
-  min-height: 70px;
-}
-
-.design.hero {
-  position: relative;
-  min-height: 520px;
-}
-
-.hero > .d-pic {
-  position: absolute;
-  inset: 0;
-  border-radius: 0;
-}
-
-.hero > .d-pic::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(transparent 30%, var(--bg));
-}
-
-.hero > .d-nav,
-.hero > .d-main {
-  position: relative;
-}
-
-.hero .d-bottom {
-  margin-top: 220px;
-}
-
-/* Color steps: 1 = background, 2 = text and photos, 3 = accent */
-.design.s1 .d-main,
-.design.s1 .d-nav,
-.design.s1 .d-blocks {
-  opacity: 0.12;
-}
-
-.design > * {
-  transition: opacity 0.6s;
-}
-
-.d-pic img.cutout {
-  object-fit: contain;
-}
+.d-pic img{object-fit:cover;object-position:center}
+.d-pic img.cutout{object-fit:contain}

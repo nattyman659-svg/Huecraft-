@@ -30,6 +30,7 @@ function renderDesign(design, fonts, box) {
   box.style.setProperty('--body', `'${f.body}'`);
   const l = LAYOUTS[design.layout];
   box.innerHTML = typeof l === "function" ? l(design) : l;
+  box.querySelectorAll('.d-nav b').forEach(b => b.textContent = design.name);
 }
 
 LAYOUTS.magazine = NAV + `<div class="d-main">${TITLE}${BTN('Read now')}</div>${BOXES}`;

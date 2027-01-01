@@ -60,3 +60,4 @@ body.on-home main{flex:1;min-height:0}
 /* design list */
 .card{content-visibility:auto;contain-intrinsic-size:auto 260px}
 .thumb>.design,.thumb>.design.hero{height:auto;min-height:500px}
+.card > b { display: block; padding: 12px; text-align: center; font-size: 1.05rem; }

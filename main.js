@@ -26,9 +26,13 @@ function loadMore() {
   found.slice(shown, shown + count).forEach(i => {
     const d = designs[i], card = document.createElement('div');
     card.className = 'card';
+    
     card.innerHTML = `<div class="thumb" inert><div></div></div><b></b><a href="#design-${i}"></a>`;
+    
     renderDesign(d, fonts, card.querySelector('.thumb > div'));
-    card.querySelector('b').textContent = d.name;
+    
+    card.querySelector(':scope > b').textContent = d.name;
+card.querySelectorAll('.d-nav b').forEach(b => b.textContent = d.name);
     card.querySelector('a').setAttribute('aria-label', 'Open ' + d.name);
     $('grid').append(card);
     sizer.observe(card.querySelector('.thumb'));
